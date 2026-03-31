@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "mcp-redis"
+name = "mcp-redis-server"
 version = "0.1.0"
 description = "MCP server that exposes Redis API to AI models"
 readme = "README.md"
@@ -32,21 +32,21 @@ lint = [
     "ruff",
     "mypy",
 ]
-all = ["mcp-redis[dev,test,lint]"]
+all = ["mcp-redis-server[dev,test,lint]"]
 
 [project.scripts]
-mcp-redis = "mcp_redis.__main__:main"
+mcp-redis-server = "mcp_redis_server.__main__:main"
 
 [project.urls]
-Homepage = "https://github.com/daedalus/mcp-redis"
-Repository = "https://github.com/daedalus/mcp-redis"
-Issues = "https://github.com/daedalus/mcp-redis/issues"
+Homepage = "https://github.com/daedalus/mcp-redis-server"
+Repository = "https://github.com/daedalus/mcp-redis-server"
+Issues = "https://github.com/daedalus/mcp-redis-server/issues"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/mcp_redis"]
+packages = ["src/mcp_redis_server"]
 
 [tool.hatch.build.targets.sdist]
-include = ["src/mcp_redis"]
+include = ["src/mcp_redis_server"]
 
 [tool.ruff]
 line-length = 88

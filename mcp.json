@@ -1,7 +1,7 @@
 {
   "mcpServers": {
-    "mcp-redis": {
-      "command": "mcp-redis",
+    "mcp-redis-server": {
+      "command": "mcp-redis-server",
       "env": {}
     }
   }

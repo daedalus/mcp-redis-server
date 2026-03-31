@@ -1,6 +1,6 @@
-"""CLI entry point for mcp-redis."""
+"""CLI entry point for mcp-redis-server."""
 
-from mcp_redis import mcp
+from mcp_redis_server import mcp
 
 
 def main() -> int:

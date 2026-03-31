@@ -1,16 +1,16 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.daedalus/mcp-redis",
+  "name": "io.github.daedalus/mcp-redis-server",
   "description": "MCP server that exposes Redis API to AI models",
   "repository": {
-    "url": "https://github.com/daedalus/mcp-redis",
+    "url": "https://github.com/daedalus/mcp-redis-server",
     "source": "github"
   },
   "version": "0.1.0",
   "packages": [
     {
       "registryType": "pypi",
-      "identifier": "mcp-redis",
+      "identifier": "mcp-redis-server",
       "version": "0.1.0",
       "transport": {
         "type": "stdio"
